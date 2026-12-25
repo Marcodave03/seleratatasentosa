@@ -22,7 +22,7 @@ export default function SiteFooter({ lang }: { lang: Locale }) {
           <div className="site-footer__top">
             <div className="site-footer__brand">
               <Link href={lp(lang, '/')} className="site-footer__logo" aria-label={`${company.name} — ${t.header.homeSuffix}`}>
-                <Image src="/images/company/logo-sts-white.png" alt="" width={64} height={64} />
+                <Image src="/images/company/logo-sts-simple-white.png" alt="" width={64} height={64} />
                 <span>PT Selera<br />Tata Sentosa</span>
               </Link>
               <p>{t.footer.about(brands.map((b) => b.name).join(t.footer.and))}</p>

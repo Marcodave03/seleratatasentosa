@@ -26,7 +26,7 @@ export default function SiteHeader({ lang }: { lang: Locale }) {
     <header className="site-header">
       <div className="site-header__inner">
         <Link href={lp(lang, '/')} className="site-logo" aria-label={`Selera Tata Sentosa — ${t.header.homeSuffix}`}>
-          <Image className="site-logo__image" src="/images/company/logo-sts.png" alt="" width={64} height={64} preload />
+          <Image className="site-logo__image" src="/images/company/logo-sts-simple.png" alt="" width={64} height={64} preload />
           <span className="site-logo__text">PT SELERA TATA SENTOSA</span>
         </Link>
         <nav aria-label={t.header.mainNav} className="site-nav" data-open={open}>

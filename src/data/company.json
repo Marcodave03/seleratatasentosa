@@ -1,0 +1,106 @@
+{
+  "name": "PT Selera Tata Sentosa",
+  "shortName": "Selera Tata Sentosa",
+  "tagline": "Hospitality & Culinary Group",
+  "headline": "Merajut Kelezatan & Inovasi di Industri Makanan & Minuman Indonesia",
+  "intro": "PT Selera Tata Sentosa menghadirkan pengalaman kuliner terbaik bagi masyarakat—mulai dari sajian minuman & hidangan penutup modern hingga kehangatan masakan Nusantara autentik.",
+  "about": [
+    "Didirikan pada 7 April 2021 dan berkedudukan di Jakarta Utara, PT Selera Tata Sentosa adalah perusahaan yang bergerak di bidang penyediaan makanan dan minuman (Food & Beverage). Kami mengelola berbagai konsep kuliner strategis untuk memenuhi selera pasar modern Indonesia.",
+    "Dengan standar operasional yang terukur dan pemilihan bahan baku berkualitas, kami terus bertumbuh menghadirkan gerai-gerai yang nyaman, higienis, dan digemari oleh keluarga, profesional, maupun generasi muda."
+  ],
+  "aboutHeading": "Dedikasi pada Cita Rasa, Kualitas & Pelayanan Terbaik",
+  "vision": "Menjadi grup usaha kuliner tepercaya di Indonesia yang memadukan inovasi tren global dan kekayaan cita rasa Nusantara.",
+  "mission": "Menyajikan produk berkualitas tinggi dengan harga kompetitif, pelayanan ramah, serta ekspansi gerai yang berkelanjutan.",
+  "stats": [
+    {
+      "value": "2021",
+      "label": "Tahun Pendirian"
+    },
+    {
+      "value": "2+",
+      "label": "Brand Kuliner Aktif"
+    },
+    {
+      "value": "PMDN",
+      "label": "Status Badan Hukum"
+    },
+    {
+      "value": "100%",
+      "label": "Komitmen Kualitas"
+    }
+  ],
+  "businessFields": {
+    "intro": "Didukung oleh izin resmi dan klasifikasi baku lapangan usaha (KBLI) yang komprehensif di sektor F&B.",
+    "items": [
+      {
+        "title": "Restoran",
+        "description": "Penyediaan makanan di bangunan tetap dengan pelayanan nyaman untuk keluarga & bisnis."
+      },
+      {
+        "title": "Kedai Minuman & Kafe",
+        "description": "Gerai minuman modern, teh, es krim, serta hidangan penutup kekinian."
+      },
+      {
+        "title": "Event Catering",
+        "description": "Jasa boga untuk acara kantor, rapat, perayaan, seminar, dan gathering perusahaan."
+      },
+      {
+        "title": "Industri Bakeri",
+        "description": "Pengembangan produk roti, kue, dan makanan ringan olahan berkualitas."
+      }
+    ]
+  },
+  "legal": {
+    "intro": "PT Selera Tata Sentosa menjalankan seluruh kegiatan usaha secara transparan dan patuh terhadap regulasi pemerintah Republik Indonesia untuk menjamin kenyamanan mitra bisnis dan pelanggan.",
+    "items": [
+      {
+        "label": "Bentuk Badan Usaha",
+        "value": "Perseroan Terbatas (PMDN)",
+        "note": "Penanaman Modal Dalam Negeri resmi"
+      },
+      {
+        "label": "Tanggal Pendirian",
+        "value": "7 April 2021",
+        "note": "Akta Pendirian Nomor 12"
+      },
+      {
+        "label": "Nomor Induk Berusaha (NIB)",
+        "value": "1288001491869",
+        "note": "Terdaftar melalui sistem OSS RBA"
+      },
+      {
+        "label": "Kedudukan Hukum",
+        "value": "Jakarta Utara",
+        "note": "Terdaftar di Kemenkumham RI"
+      }
+    ],
+    "foundingDate": "2021-04-07",
+    "nib": "1288001491869",
+    "kbli": [
+      "56101",
+      "56304"
+    ]
+  },
+  "contact": {
+    "intro": "Untuk kebutuhan reservasi rombongan, pesanan catering perusahaan, peluang kemitraan, maupun pertanyaan umum, silakan hubungi kantor pusat kami.",
+    "address": {
+      "street": "Ruko Golf Island Blok E Nomor 109-111, Kapuk Muara",
+      "district": "Penjaringan",
+      "city": "Jakarta Utara",
+      "region": "DKI Jakarta",
+      "postalCode": "14470",
+      "country": "ID",
+      "full": "Ruko Golf Island Blok E Nomor 109-111, Kapuk Muara, Penjaringan, Jakarta Utara, DKI Jakarta 14470"
+    },
+    "phone": "0813-1932-6572",
+    "whatsapp": "6281319326572",
+    "email": "seleratata.sentosa@gmail.com",
+    "topics": [
+      "Pertanyaan Umum Korporat",
+      "Tian Lala (TSM Cibubur)",
+      "Gadang Barubah (Puri Indah)",
+      "Catering & Acara Perusahaan",
+      "Peluang Kemitraan"
+    ]
+  }
+}

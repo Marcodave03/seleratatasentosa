@@ -1,0 +1,30 @@
+node_modules/
+.next/
+.vercel/
+.env*
+!.env.example
+*.tsbuildinfo
+docs/sources/*.traineddata*
+docs/sources/images/gadang-*.png
+
+# scratch output from local checks
+tmp/
+
+# internal research material: source PDFs, references, notes (kept local, never in the public repo)
+docs/*
+!docs/data/
+docs/data/*
+!docs/data/company.json
+!docs/data/brands.json
+!docs/data/menus.json
+
+# local-only scripts that read the internal source PDFs / reference captures
+scripts/legacy/
+scripts/browse-references.mjs
+scripts/collect-photo-references.mjs
+scripts/crop-gadang-photos.mjs
+scripts/inspect-reference-pages.mjs
+scripts/prepare-brand-images.mjs
+scripts/prepare-company-logo.mjs
+scripts/prepare-hero-slides.mjs
+scripts/prepare-tianlala-media.mjs

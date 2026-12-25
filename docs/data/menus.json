@@ -1,0 +1,312 @@
+{
+  "_format": "Setiap item: [nama, harga dalam ribuan rupiah (angka) | 'a/b' untuk dua harga | null, flags ('chef','new','soon','bestseller' dipisah koma) , deskripsi opsional]. Dikembangkan menjadi src/data/menus.json oleh scripts/build-data.mjs.",
+  "menus": [
+    {
+      "slug": "gadang-barubah",
+      "brand": "gadang-barubah",
+      "title": "Menu Gadang Barubah",
+      "location": "Gadang Barubah",
+      "notes": ["Semua harga belum termasuk pajak dan biaya layanan.", "Tanda Chef menandakan rekomendasi chef kami."],
+      "sections": [
+        {
+          "title": "Menu Baru",
+          "items": [
+            ["Ayam Pop Crispy", 34, "new"],
+            ["Itiak Lado Mudo", 59, "new"],
+            ["Tunjang Asam Padeh", 39, "new"],
+            ["Sambal Ikan Teri", 20, "new"],
+            ["Udang Bawang", 45, "new"],
+            ["Ayam Galundi", null, "soon"]
+          ]
+        },
+        {
+          "title": "Signature",
+          "items": [
+            ["Rendang Daging", 36.5, "chef", "Dari warisan dapur Minangkabau, rendang lahir sebagai simbol kesabaran dan kehangatan. Rempah-rempah terbaik berpadu dalam proses memasak yang penuh ketelatenan, menghadirkan cita rasa yang kaya, dalam, dan tak lekang oleh waktu."],
+            ["Gulai Ikan Kepala Kakap", 160, "chef", "Kepala ikan segar yang dimasak perlahan dalam kuah gulai kaya rempah, menghadirkan rasa gurih dan lembut yang menyatu sempurna. Perpaduan tradisi Nusantara dengan sentuhan modern ini menjadikan setiap suapan pengalaman yang hangat, berkelas, dan penuh karakter."],
+            ["Ayam Pop", 36, "chef", "Ayam pop adalah wujud kelezatan sederhana yang dirawat oleh tradisi Minangkabau. Dimasak dalam bumbu ringan yang aromatik, dagingnya menjadi lembut dan bersih dalam rasa. Hidangan klasik ini kami hadirkan dengan tampilan modern untuk pengalaman yang lebih refined tanpa kehilangan sentuhan autentiknya."],
+            ["Tunjang Hotplate", 43, "chef", "Potongan tunjang yang empuk tersaji di atas hotplate panas, memperkuat cita rasa gulai yang gurih dan aromatik. Sajian ini menawarkan sensasi hangat dan kaya rasa, memberikan pengalaman menikmati tunjang dengan lebih nikmat dan penuh karakter."],
+            ["Telur Barendo", 33, "chef", "Kelezatan telur goreng khas Minang yang renyah dan ringan, diolah dengan cara tradisional namun disajikan dengan gaya yang lebih modern. Hidangan sederhana yang tetap berkesan."],
+            ["Nasi Rames", 33, "", "Nasi rames menghadirkan perpaduan nasi hangat, lauk, dan sayur dalam satu piring yang lengkap dan mengenyangkan."]
+          ]
+        },
+        {
+          "title": "Rendang (Kemasan)",
+          "note": "Rendang Daging tersedia per porsi, ½ kg, dan 1 kg.",
+          "items": [
+            ["Rendang Daging 1 Porsi", 36.5, "chef"],
+            ["Rendang Daging ½ Kg", 199, "chef"],
+            ["Rendang Daging 1 Kg", 395, "chef"]
+          ]
+        },
+        {
+          "title": "Dendeng",
+          "items": [
+            ["Dendeng Balado", 37, "chef"],
+            ["Dendeng Batokok", 39, ""],
+            ["Dendeng Lambok Merah", 39, "chef"],
+            ["Dendeng Bakar Sambal Hijau", 39, "", "Sejak dulu, dendeng batokok dikenal sebagai hidangan kebanggaan Minangkabau. Warisan rasa ini terus bertahan dan kini kami hadirkan kembali di meja Anda. Bumbu khas Minang menghadirkan kelezatan yang menyatukan masa lalu dan hari ini."]
+          ]
+        },
+        {
+          "title": "Ikan & Seafood",
+          "items": [
+            ["Ikan Bilis Sambal Hijau", 37, "chef"],
+            ["Ikan Bilis Cabe Garam", 35, "chef", "Ikan bilis pilihan digoreng hingga renyah, kemudian dipadu dengan potongan cabai segar dan taburan garam seimbang. Perpaduan sederhana ini menghadirkan rasa gurih, pedas, dan asin yang harmonis."],
+            ["Udang Tofu", 65, "", "Udang dan tofu diolah menjadi sajian yang ringan namun berkarakter. Hidangan ini menonjolkan kelembutan tofu dan kelezatan udang dalam penyajian yang rapi dan modern."],
+            ["Udang Goreng Kering Sambal Ijo/Merah", 45, ""],
+            ["Udang Sambal Pete", 40, ""]
+          ]
+        },
+        {
+          "title": "Ayam",
+          "items": [
+            ["Ayam Nanas", 31.5, ""],
+            ["Ayam Bakar", 35, ""],
+            ["Ayam Gulai", 35, "", "Ayam yang dimasak dalam kuah gulai khas Minang, menghadirkan rasa yang kaya namun tetap lembut di lidah. Hidangan ini membawa kehangatan tradisi dalam penyajian yang lebih modern."],
+            ["Ayam Tuturuga", 31.5, ""],
+            ["Ayam Sambal Hijau", 31.5, ""],
+            ["Ayam Kalio", 32, ""],
+            ["Ayam Goreng", 35, "", "Interpretasi modern dari ayam goreng yang dibuat dengan perhatian pada rasa dan tampilan. Renyah, ringan, dan tersaji dengan cara yang lebih tertata."],
+            ["Ayam Balado", 33, "chef"],
+            ["Ayam Rendang", 33, ""]
+          ]
+        },
+        {
+          "title": "Daging & Jeroan",
+          "items": [
+            ["Paru Sambal Hijau", 39, ""],
+            ["Kikil Sambal Hijau", 38, "chef"],
+            ["Paru Goreng", 39, ""],
+            ["Lidah Cabe Ijo", 39, ""],
+            ["Gulai Daging Cincang", 45, ""],
+            ["Gulai Tunjang", 39, "chef"],
+            ["Gulai Otak", 38, "chef"]
+          ]
+        },
+        {
+          "title": "Telur",
+          "items": [
+            ["Telur Gulai", 23, ""],
+            ["Telur Dadar Padang", 24, ""],
+            ["Telur Balado", 20, ""]
+          ]
+        },
+        {
+          "title": "Sate",
+          "items": [
+            ["Sate Lidah", 49, ""],
+            ["Sate Padang Daging", 49, ""],
+            ["Sate Padang Mix", 49, ""],
+            ["Sate Jando Baracik", 38, ""]
+          ]
+        },
+        {
+          "title": "Sayur",
+          "items": [
+            ["Gulai Daun Singkong Tumbuk", 26, ""],
+            ["Jengkol Rendang", 29, ""],
+            ["Terong Sambalado", 29, ""],
+            ["Jengkol Gulai", 30, ""],
+            ["Gulai Nangka", 25, ""],
+            ["Daun Singkong", 21, ""],
+            ["Jengkol Sambal Hijau", 30, ""]
+          ]
+        },
+        {
+          "title": "Pelengkap",
+          "items": [
+            ["Jangek", 28, ""],
+            ["Jangek Siram", 33, ""],
+            ["Perkedel Daging", 25, ""]
+          ]
+        },
+        {
+          "title": "Sambal",
+          "items": [
+            ["Sambal Hijau", 18, ""],
+            ["Sambal Merah", 18, ""],
+            ["Sambal Kentang Ati", 23, ""],
+            ["Sambal Petai", 22, ""]
+          ]
+        },
+        {
+          "title": "Dessert",
+          "items": [
+            ["Buah Potong Campur", 29, ""],
+            ["Sunkist Potong", 25, ""],
+            ["Klepon Cake", 32, ""],
+            ["Pudding Srikaya", 15, ""],
+            ["Pudding Coklat", 15, ""],
+            ["Lotus Biscoff", 35, ""]
+          ]
+        },
+        {
+          "title": "Rancak Cilik (Paket Anak)",
+          "package": true,
+          "items": [
+            ["Rancak Cilik Telur Barendo", 43, ""],
+            ["Rancak Cilik Ayam Goreng", 49, ""],
+            ["Rancak Cilik Ayam Pop", 49, ""]
+          ]
+        },
+        {
+          "title": "Add On",
+          "items": [
+            ["Nasi Putih", 14, ""],
+            ["Lontong", 6, ""]
+          ]
+        },
+        {
+          "title": "Signature Drink",
+          "items": [
+            ["Es Durian", 42, "chef"],
+            ["Es Kelapa Jeruk", 33, "chef"],
+            ["Es Kelapa Aren", 32, "chef"],
+            ["Es Kelapa Muda", 31, "chef"],
+            ["Es Tebak Minang", 40, "chef"],
+            ["Es Selasih Lychee", 31, "chef"],
+            ["Es Timun Serut", 25, "chef"],
+            ["Es Jeruk Nipis", 21, "chef"],
+            ["Jeruk Nipis (Panas/Dingin)", "20/21", "chef"],
+            ["Jeruk Peras (Panas/Dingin)", "25/26", "chef"],
+            ["Es Teler", 38, "chef"],
+            ["Es Nangka", 26, "chef"],
+            ["Es Lemon Madu", 26, "chef"],
+            ["Lemon Madu Hangat", 25, "chef"],
+            ["Blended Yoghurt Pisang Naga", 32, "chef"],
+            ["Es Campur", 35, "chef"],
+            ["Kunyit Lemon Madu", 29, "chef"]
+          ]
+        },
+        {
+          "title": "Juice Series",
+          "items": [
+            ["Jus Terong Belanda", 32, ""],
+            ["Jus Belimbing", 30, ""],
+            ["Jus Jambu", 30, ""],
+            ["Jus Mangga", 33, ""],
+            ["Jus Timun", 25, ""],
+            ["Jus Tomat", 27, ""],
+            ["Jus Durian", 33, ""],
+            ["Jus Melon", 30, ""]
+          ]
+        },
+        {
+          "title": "Coffee Series",
+          "items": [
+            ["Es Kopi Susu Gula Aren", 29, ""],
+            ["Kopi Hitam (Panas/Dingin)", "26/27", ""],
+            ["Kopi Susu Panas", 28, ""]
+          ]
+        },
+        {
+          "title": "Tea Series",
+          "items": [
+            ["Es Teh Tarik", 24, ""],
+            ["Lemon Tea (Panas/Dingin)", "23/25", ""],
+            ["Teh Manis (Panas/Dingin)", "14/15", ""],
+            ["Teh Tawar Free Refill (Panas/Dingin)", 13, ""],
+            ["Es Teh Leci", 29, ""],
+            ["Teh Talua", 28, ""]
+          ]
+        },
+        {
+          "title": "Mineral",
+          "items": [
+            ["Air Mineral", 14, ""]
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "tianlala",
+      "brand": "tianlala",
+      "title": "Menu Tianlala",
+      "location": "Tian Lala",
+      "notes": ["Topping tambahan Rp2.000: Boba, Coconut Jelly, Crystal Jelly, Pudding, Popping Boba, Waffle Cones, Oreo Crumbs.", "Sugar level: Normal 100%, Less 70%, Half 50%. Ice level: Normal / Less."],
+      "sections": [
+        {
+          "title": "Fresh Fruit Tea",
+          "image": "/images/menu/tianlala/fruit-tea.webp",
+          "items": [
+            ["Ice Fresh Lemonade", 10, ""],
+            ["Peach Oolong Tea", 10, ""],
+            ["Jasmine Green Tea", 10, ""],
+            ["Ice Lemon Tea", 12, ""],
+            ["Peach Crystal Tea", 18, ""],
+            ["Watermelon Explosion", 18, ""],
+            ["Tropical Passion Fruit Tea", 16, ""],
+            ["Mango Passion Fruit Tea", 16, ""],
+            ["Milky Mango", 15, ""]
+          ]
+        },
+        {
+          "title": "Premium Milk Tea",
+          "image": "/images/menu/tianlala/premium-milk-tea.webp",
+          "items": [
+            ["Blooming Jasmine Milk Tea", 20, "bestseller"],
+            ["Peach Oolong Milk Tea", 20, "bestseller"],
+            ["Signature Earl Grey Milk Tea", 20, "new"]
+          ]
+        },
+        {
+          "title": "Milk Tea",
+          "image": "/images/menu/tianlala/milk-tea.webp",
+          "items": [
+            ["Lemon Milk", 13, ""],
+            ["Full Topping Milk Tea", 22, ""],
+            ["Caramel Pudding Milk Tea", "19/22", ""],
+            ["Boba Milk Tea", "19/22", ""],
+            ["Brown Sugar Boba Milk Tea", "19/22", ""],
+            ["Coconut Jelly Milk Tea", "19/22", ""],
+            ["Chocolate Oreo Milk Tea", "19/22", ""]
+          ]
+        },
+        {
+          "title": "Shaker & Smoothies",
+          "image": "/images/menu/tianlala/shaker.webp",
+          "items": [
+            ["Shake-a-Grape Tea", 22, "bestseller"],
+            ["Shake-a-Mango Tea", 22, "bestseller"],
+            ["Shake-a-Strawberry Tea", 22, "bestseller"],
+            ["Grape Pudding Smoothies", 22, ""],
+            ["Mango Pudding Smoothies", 22, ""],
+            ["Strawberry Pudding Smoothies", 22, ""]
+          ]
+        },
+        {
+          "title": "Coffee",
+          "image": "/images/menu/tianlala/coffee.webp",
+          "items": [
+            ["Iced Americano", 15, ""],
+            ["Iced Mocha Float", 18, ""],
+            ["Iced Latte", 20, ""],
+            ["Iced Coffee Float", 22, ""]
+          ]
+        },
+        {
+          "title": "Ice Cream & Sundaes",
+          "image": "/images/menu/tianlala/sundae.webp",
+          "items": [
+            ["Tianlala Ice Cream", 8, ""],
+            ["Tianlala Yogurt Ice Cream", 8, ""],
+            ["Strawberry Sundae", 15, ""],
+            ["Mango Sundae", 16, ""],
+            ["Chocolate Oreo Sundae", 16, ""],
+            ["Brown Sugar Boba Sundae", 16, ""]
+          ]
+        },
+        {
+          "title": "Bucket Series (Paket Berbagi 1 Liter)",
+          "package": true,
+          "image": "/images/menu/tianlala/bucket.webp",
+          "items": [
+            ["Fresh Fruit Tea Bucket", 26, "bestseller", "Ember teh buah segar 1 liter untuk dinikmati bersama."],
+            ["Happy Family Bucket", 26, "bestseller", "Ember milk tea kebahagiaan 1 liter untuk keluarga."]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "ice-fresh-lemonade": {
+    "photo": "/images/menu/tianlala/products/ice-fresh-lemonade.webp"
+  },
+  "peach-crystal-tea": {
+    "photo": "/images/menu/tianlala/products/peach-crystal-tea.webp",
+    "cutout": {
+      "src": "/images/menu/tianlala/cutouts/peach-crystal-tea.webp",
+      "width": 216,
+      "height": 422
+    }
+  },
+  "blooming-jasmine-milk-tea": {
+    "photo": "/images/menu/tianlala/products/blooming-jasmine-milk-tea.webp",
+    "cutout": {
+      "src": "/images/menu/tianlala/cutouts/blooming-jasmine-milk-tea.webp",
+      "width": 827,
+      "height": 900
+    }
+  },
+  "full-topping-milk-tea": {
+    "photo": "/images/menu/tianlala/products/full-topping-milk-tea.webp"
+  },
+  "brown-sugar-boba-milk-tea": {
+    "photo": "/images/menu/tianlala/products/brown-sugar-boba-milk-tea.webp"
+  },
+  "coconut-jelly-milk-tea": {
+    "photo": "/images/menu/tianlala/products/coconut-jelly-milk-tea.webp"
+  },
+  "shake-a-grape-tea": {
+    "photo": "/images/menu/tianlala/products/shake-a-grape-tea.webp",
+    "cutout": {
+      "src": "/images/menu/tianlala/cutouts/shake-a-grape-tea.webp",
+      "width": 923,
+      "height": 900
+    }
+  },
+  "shake-a-mango-tea": {
+    "photo": "/images/menu/tianlala/products/shake-a-mango-tea.webp"
+  },
+  "mango-sundae": {
+    "photo": "/images/menu/tianlala/products/mango-sundae.webp",
+    "cutout": {
+      "src": "/images/menu/tianlala/cutouts/mango-sundae.webp",
+      "width": 1031,
+      "height": 627
+    }
+  },
+  "fresh-fruit-tea-bucket": {
+    "photo": "/images/menu/tianlala/products/fresh-fruit-tea-bucket.webp",
+    "cutout": {
+      "src": "/images/menu/tianlala/cutouts/fresh-fruit-tea-bucket.webp",
+      "width": 1028,
+      "height": 900
+    }
+  },
+  "happy-family-bucket": {
+    "photo": "/images/menu/tianlala/products/happy-family-bucket.webp"
+  }
+}

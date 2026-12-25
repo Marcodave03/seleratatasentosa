@@ -1,0 +1,2102 @@
+[
+  {
+    "slug": "gadang-barubah",
+    "brand": "gadang-barubah",
+    "title": "Menu Gadang Barubah",
+    "location": "Gadang Barubah",
+    "notes": [
+      "Semua harga belum termasuk pajak dan biaya layanan.",
+      "Tanda Chef menandakan rekomendasi chef kami."
+    ],
+    "sections": [
+      {
+        "id": "menu-baru",
+        "title": "Menu Baru",
+        "note": null,
+        "isPackage": false,
+        "items": [
+          {
+            "id": "ayam-pop-crispy",
+            "slug": "ayam-pop-crispy",
+            "name": "Ayam Pop Crispy",
+            "price": 34000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [
+              "new"
+            ],
+            "description": null,
+            "image": "/images/menu/gadang/ayam-pop-crispy.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "itiak-lado-mudo",
+            "slug": "itiak-lado-mudo",
+            "name": "Itiak Lado Mudo",
+            "price": 59000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [
+              "new"
+            ],
+            "description": null,
+            "image": "/images/menu/gadang/itiak-lado-mudo.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "tunjang-asam-padeh",
+            "slug": "tunjang-asam-padeh",
+            "name": "Tunjang Asam Padeh",
+            "price": 39000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [
+              "new"
+            ],
+            "description": null,
+            "image": "/images/menu/gadang/tunjang-asam-padeh.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "sambal-ikan-teri",
+            "slug": "sambal-ikan-teri",
+            "name": "Sambal Ikan Teri",
+            "price": 20000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [
+              "new"
+            ],
+            "description": null,
+            "image": "/images/menu/gadang/sambal-ikan-teri.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "udang-bawang",
+            "slug": "udang-bawang",
+            "name": "Udang Bawang",
+            "price": 45000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [
+              "new"
+            ],
+            "description": null,
+            "image": "/images/menu/gadang/udang-bawang.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "ayam-galundi",
+            "slug": "ayam-galundi",
+            "name": "Ayam Galundi",
+            "price": null,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [
+              "soon"
+            ],
+            "description": null,
+            "image": "/images/menu/gadang/ayam-galundi.webp",
+            "imageKind": "product"
+          }
+        ]
+      },
+      {
+        "id": "signature",
+        "title": "Signature",
+        "note": null,
+        "isPackage": false,
+        "items": [
+          {
+            "id": "rendang-daging",
+            "slug": "rendang-daging",
+            "name": "Rendang Daging",
+            "price": 36500,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [
+              "chef"
+            ],
+            "description": "Dari warisan dapur Minangkabau, rendang lahir sebagai simbol kesabaran dan kehangatan. Rempah-rempah terbaik berpadu dalam proses memasak yang penuh ketelatenan, menghadirkan cita rasa yang kaya, dalam, dan tak lekang oleh waktu.",
+            "image": "/images/menu/gadang/rendang-daging.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "gulai-ikan-kepala-kakap",
+            "slug": "gulai-ikan-kepala-kakap",
+            "name": "Gulai Ikan Kepala Kakap",
+            "price": 160000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [
+              "chef"
+            ],
+            "description": "Kepala ikan segar yang dimasak perlahan dalam kuah gulai kaya rempah, menghadirkan rasa gurih dan lembut yang menyatu sempurna. Perpaduan tradisi Nusantara dengan sentuhan modern ini menjadikan setiap suapan pengalaman yang hangat, berkelas, dan penuh karakter.",
+            "image": "/images/menu/gadang/gulai-kepala-ikan-kakap.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "ayam-pop",
+            "slug": "ayam-pop",
+            "name": "Ayam Pop",
+            "price": 36000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [
+              "chef"
+            ],
+            "description": "Ayam pop adalah wujud kelezatan sederhana yang dirawat oleh tradisi Minangkabau. Dimasak dalam bumbu ringan yang aromatik, dagingnya menjadi lembut dan bersih dalam rasa. Hidangan klasik ini kami hadirkan dengan tampilan modern untuk pengalaman yang lebih refined tanpa kehilangan sentuhan autentiknya.",
+            "image": "/images/menu/gadang/ayam-pop.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "tunjang-hotplate",
+            "slug": "tunjang-hotplate",
+            "name": "Tunjang Hotplate",
+            "price": 43000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [
+              "chef"
+            ],
+            "description": "Potongan tunjang yang empuk tersaji di atas hotplate panas, memperkuat cita rasa gulai yang gurih dan aromatik. Sajian ini menawarkan sensasi hangat dan kaya rasa, memberikan pengalaman menikmati tunjang dengan lebih nikmat dan penuh karakter.",
+            "image": "/images/menu/gadang/tunjang-hotplate.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "telur-barendo",
+            "slug": "telur-barendo",
+            "name": "Telur Barendo",
+            "price": 33000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [
+              "chef"
+            ],
+            "description": "Kelezatan telur goreng khas Minang yang renyah dan ringan, diolah dengan cara tradisional namun disajikan dengan gaya yang lebih modern. Hidangan sederhana yang tetap berkesan.",
+            "image": "/images/menu/gadang/telur-barendo.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "nasi-rames",
+            "slug": "nasi-rames",
+            "name": "Nasi Rames",
+            "price": 33000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": "Nasi rames menghadirkan perpaduan nasi hangat, lauk, dan sayur dalam satu piring yang lengkap dan mengenyangkan.",
+            "image": "/images/menu/gadang/nasi-rames.webp",
+            "imageKind": "product"
+          }
+        ]
+      },
+      {
+        "id": "rendang",
+        "title": "Rendang (Kemasan)",
+        "note": "Rendang Daging tersedia per porsi, ½ kg, dan 1 kg.",
+        "isPackage": false,
+        "items": [
+          {
+            "id": "rendang-daging-1-porsi",
+            "slug": "rendang-daging-1-porsi",
+            "name": "Rendang Daging 1 Porsi",
+            "price": 36500,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [
+              "chef"
+            ],
+            "description": null,
+            "image": "/images/menu/gadang/rendang-daging.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "rendang-daging-setengah-kg",
+            "slug": "rendang-daging-setengah-kg",
+            "name": "Rendang Daging ½ Kg",
+            "price": 199000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [
+              "chef"
+            ],
+            "description": null,
+            "image": "/images/menu/gadang/rendang-daging.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "rendang-daging-1-kg",
+            "slug": "rendang-daging-1-kg",
+            "name": "Rendang Daging 1 Kg",
+            "price": 395000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [
+              "chef"
+            ],
+            "description": null,
+            "image": "/images/menu/gadang/rendang-daging.webp",
+            "imageKind": "product"
+          }
+        ]
+      },
+      {
+        "id": "dendeng",
+        "title": "Dendeng",
+        "note": null,
+        "isPackage": false,
+        "items": [
+          {
+            "id": "dendeng-balado",
+            "slug": "dendeng-balado",
+            "name": "Dendeng Balado",
+            "price": 37000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [
+              "chef"
+            ],
+            "description": null,
+            "image": "/images/menu/gadang/dendeng-balado.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "dendeng-batokok",
+            "slug": "dendeng-batokok",
+            "name": "Dendeng Batokok",
+            "price": 39000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/dendeng-batokok.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "dendeng-lambok-merah",
+            "slug": "dendeng-lambok-merah",
+            "name": "Dendeng Lambok Merah",
+            "price": 39000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [
+              "chef"
+            ],
+            "description": null,
+            "image": "/images/menu/gadang/dendeng-lambok-merah.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "dendeng-bakar-sambal-hijau",
+            "slug": "dendeng-bakar-sambal-hijau",
+            "name": "Dendeng Bakar Sambal Hijau",
+            "price": 39000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": "Sejak dulu, dendeng batokok dikenal sebagai hidangan kebanggaan Minangkabau. Warisan rasa ini terus bertahan dan kini kami hadirkan kembali di meja Anda. Bumbu khas Minang menghadirkan kelezatan yang menyatukan masa lalu dan hari ini.",
+            "image": "/images/menu/gadang/dendeng-bakar-sambal-hijau.webp",
+            "imageKind": "product"
+          }
+        ]
+      },
+      {
+        "id": "ikan-dan-seafood",
+        "title": "Ikan & Seafood",
+        "note": null,
+        "isPackage": false,
+        "items": [
+          {
+            "id": "ikan-bilis-sambal-hijau",
+            "slug": "ikan-bilis-sambal-hijau",
+            "name": "Ikan Bilis Sambal Hijau",
+            "price": 37000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [
+              "chef"
+            ],
+            "description": null,
+            "image": "/images/menu/gadang/ikan-bilis-sambal-hijau.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "ikan-bilis-cabe-garam",
+            "slug": "ikan-bilis-cabe-garam",
+            "name": "Ikan Bilis Cabe Garam",
+            "price": 35000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [
+              "chef"
+            ],
+            "description": "Ikan bilis pilihan digoreng hingga renyah, kemudian dipadu dengan potongan cabai segar dan taburan garam seimbang. Perpaduan sederhana ini menghadirkan rasa gurih, pedas, dan asin yang harmonis.",
+            "image": "/images/menu/gadang/ikan-bilis-cabe-garam.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "udang-tofu",
+            "slug": "udang-tofu",
+            "name": "Udang Tofu",
+            "price": 65000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": "Udang dan tofu diolah menjadi sajian yang ringan namun berkarakter. Hidangan ini menonjolkan kelembutan tofu dan kelezatan udang dalam penyajian yang rapi dan modern.",
+            "image": "/images/menu/gadang/udang-tofu.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "udang-goreng-kering-sambal-ijo-merah",
+            "slug": "udang-goreng-kering-sambal-ijo-merah",
+            "name": "Udang Goreng Kering Sambal Ijo/Merah",
+            "price": 45000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/udang-goreng-kering-sambal-ijo-merah.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "udang-sambal-pete",
+            "slug": "udang-sambal-pete",
+            "name": "Udang Sambal Pete",
+            "price": 40000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/udang-sambal-pete.webp",
+            "imageKind": "product"
+          }
+        ]
+      },
+      {
+        "id": "ayam",
+        "title": "Ayam",
+        "note": null,
+        "isPackage": false,
+        "items": [
+          {
+            "id": "ayam-nanas",
+            "slug": "ayam-nanas",
+            "name": "Ayam Nanas",
+            "price": 31500,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/ayam-nanas.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "ayam-bakar",
+            "slug": "ayam-bakar",
+            "name": "Ayam Bakar",
+            "price": 35000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/ayam-bakar.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "ayam-gulai",
+            "slug": "ayam-gulai",
+            "name": "Ayam Gulai",
+            "price": 35000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": "Ayam yang dimasak dalam kuah gulai khas Minang, menghadirkan rasa yang kaya namun tetap lembut di lidah. Hidangan ini membawa kehangatan tradisi dalam penyajian yang lebih modern.",
+            "image": "/images/menu/gadang/ayam-gulai.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "ayam-tuturuga",
+            "slug": "ayam-tuturuga",
+            "name": "Ayam Tuturuga",
+            "price": 31500,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/ayam-tuturuga.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "ayam-sambal-hijau",
+            "slug": "ayam-sambal-hijau",
+            "name": "Ayam Sambal Hijau",
+            "price": 31500,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/ayam-sambal-hijau.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "ayam-kalio",
+            "slug": "ayam-kalio",
+            "name": "Ayam Kalio",
+            "price": 32000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/ayam-kalio.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "ayam-goreng",
+            "slug": "ayam-goreng",
+            "name": "Ayam Goreng",
+            "price": 35000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": "Interpretasi modern dari ayam goreng yang dibuat dengan perhatian pada rasa dan tampilan. Renyah, ringan, dan tersaji dengan cara yang lebih tertata.",
+            "image": "/images/menu/gadang/ayam-goreng.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "ayam-balado",
+            "slug": "ayam-balado",
+            "name": "Ayam Balado",
+            "price": 33000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [
+              "chef"
+            ],
+            "description": null,
+            "image": "/images/menu/gadang/ayam-balado.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "ayam-rendang",
+            "slug": "ayam-rendang",
+            "name": "Ayam Rendang",
+            "price": 33000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/ayam-rendang.webp",
+            "imageKind": "product"
+          }
+        ]
+      },
+      {
+        "id": "daging-dan-jeroan",
+        "title": "Daging & Jeroan",
+        "note": null,
+        "isPackage": false,
+        "items": [
+          {
+            "id": "paru-sambal-hijau",
+            "slug": "paru-sambal-hijau",
+            "name": "Paru Sambal Hijau",
+            "price": 39000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/paru-sambal-hijau.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "kikil-sambal-hijau",
+            "slug": "kikil-sambal-hijau",
+            "name": "Kikil Sambal Hijau",
+            "price": 38000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [
+              "chef"
+            ],
+            "description": null,
+            "image": "/images/menu/gadang/kikil-sambal-hijau.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "paru-goreng",
+            "slug": "paru-goreng",
+            "name": "Paru Goreng",
+            "price": 39000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/paru-goreng.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "lidah-cabe-ijo",
+            "slug": "lidah-cabe-ijo",
+            "name": "Lidah Cabe Ijo",
+            "price": 39000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": null,
+            "imageKind": null
+          },
+          {
+            "id": "gulai-daging-cincang",
+            "slug": "gulai-daging-cincang",
+            "name": "Gulai Daging Cincang",
+            "price": 45000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/gulai-daging-cincang.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "gulai-tunjang",
+            "slug": "gulai-tunjang",
+            "name": "Gulai Tunjang",
+            "price": 39000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [
+              "chef"
+            ],
+            "description": null,
+            "image": "/images/menu/gadang/gulai-tunjang.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "gulai-otak",
+            "slug": "gulai-otak",
+            "name": "Gulai Otak",
+            "price": 38000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [
+              "chef"
+            ],
+            "description": null,
+            "image": "/images/menu/gadang/gulai-otak.webp",
+            "imageKind": "product"
+          }
+        ]
+      },
+      {
+        "id": "telur",
+        "title": "Telur",
+        "note": null,
+        "isPackage": false,
+        "items": [
+          {
+            "id": "telur-gulai",
+            "slug": "telur-gulai",
+            "name": "Telur Gulai",
+            "price": 23000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/telur-gulai.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "telur-dadar-padang",
+            "slug": "telur-dadar-padang",
+            "name": "Telur Dadar Padang",
+            "price": 24000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/telur-dadar-padang.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "telur-balado",
+            "slug": "telur-balado",
+            "name": "Telur Balado",
+            "price": 20000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/telur-balado.webp",
+            "imageKind": "product"
+          }
+        ]
+      },
+      {
+        "id": "sate",
+        "title": "Sate",
+        "note": null,
+        "isPackage": false,
+        "items": [
+          {
+            "id": "sate-lidah",
+            "slug": "sate-lidah",
+            "name": "Sate Lidah",
+            "price": 49000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/sate-lidah.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "sate-padang-daging",
+            "slug": "sate-padang-daging",
+            "name": "Sate Padang Daging",
+            "price": 49000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/sate-padang-daging.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "sate-padang-mix",
+            "slug": "sate-padang-mix",
+            "name": "Sate Padang Mix",
+            "price": 49000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/sate-padang-mix.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "sate-jando-baracik",
+            "slug": "sate-jando-baracik",
+            "name": "Sate Jando Baracik",
+            "price": 38000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/sate-jando-baracik.webp",
+            "imageKind": "product"
+          }
+        ]
+      },
+      {
+        "id": "sayur",
+        "title": "Sayur",
+        "note": null,
+        "isPackage": false,
+        "items": [
+          {
+            "id": "gulai-daun-singkong-tumbuk",
+            "slug": "gulai-daun-singkong-tumbuk",
+            "name": "Gulai Daun Singkong Tumbuk",
+            "price": 26000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/gulai-daun-singkong-tumbuk.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "jengkol-rendang",
+            "slug": "jengkol-rendang",
+            "name": "Jengkol Rendang",
+            "price": 29000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/jengkol-rendang.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "terong-sambalado",
+            "slug": "terong-sambalado",
+            "name": "Terong Sambalado",
+            "price": 29000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/terong-sambalado.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "jengkol-gulai",
+            "slug": "jengkol-gulai",
+            "name": "Jengkol Gulai",
+            "price": 30000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/jengkol-gulai.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "gulai-nangka",
+            "slug": "gulai-nangka",
+            "name": "Gulai Nangka",
+            "price": 25000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/gulai-nangka.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "daun-singkong",
+            "slug": "daun-singkong",
+            "name": "Daun Singkong",
+            "price": 21000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/daun-singkong.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "jengkol-sambal-hijau",
+            "slug": "jengkol-sambal-hijau",
+            "name": "Jengkol Sambal Hijau",
+            "price": 30000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/jengkol-sambal-hijau.webp",
+            "imageKind": "product"
+          }
+        ]
+      },
+      {
+        "id": "pelengkap",
+        "title": "Pelengkap",
+        "note": null,
+        "isPackage": false,
+        "items": [
+          {
+            "id": "jangek",
+            "slug": "jangek",
+            "name": "Jangek",
+            "price": 28000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/jangek.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "jangek-siram",
+            "slug": "jangek-siram",
+            "name": "Jangek Siram",
+            "price": 33000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/jangek-siram.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "perkedel-daging",
+            "slug": "perkedel-daging",
+            "name": "Perkedel Daging",
+            "price": 25000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/perkedel-daging.webp",
+            "imageKind": "product"
+          }
+        ]
+      },
+      {
+        "id": "sambal",
+        "title": "Sambal",
+        "note": null,
+        "isPackage": false,
+        "items": [
+          {
+            "id": "sambal-hijau",
+            "slug": "sambal-hijau",
+            "name": "Sambal Hijau",
+            "price": 18000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/sambal-hijau.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "sambal-merah",
+            "slug": "sambal-merah",
+            "name": "Sambal Merah",
+            "price": 18000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/sambal-merah.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "sambal-kentang-ati",
+            "slug": "sambal-kentang-ati",
+            "name": "Sambal Kentang Ati",
+            "price": 23000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/sambal-kentang-ati.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "sambal-petai",
+            "slug": "sambal-petai",
+            "name": "Sambal Petai",
+            "price": 22000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/sambal-petai.webp",
+            "imageKind": "product"
+          }
+        ]
+      },
+      {
+        "id": "dessert",
+        "title": "Dessert",
+        "note": null,
+        "isPackage": false,
+        "items": [
+          {
+            "id": "buah-potong-campur",
+            "slug": "buah-potong-campur",
+            "name": "Buah Potong Campur",
+            "price": 29000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/buah-potong-campur.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "sunkist-potong",
+            "slug": "sunkist-potong",
+            "name": "Sunkist Potong",
+            "price": 25000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/sunkist-potong.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "klepon-cake",
+            "slug": "klepon-cake",
+            "name": "Klepon Cake",
+            "price": 32000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/klepon-cake.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "pudding-srikaya",
+            "slug": "pudding-srikaya",
+            "name": "Pudding Srikaya",
+            "price": 15000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/pudding-srikaya.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "pudding-coklat",
+            "slug": "pudding-coklat",
+            "name": "Pudding Coklat",
+            "price": 15000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/pudding-coklat.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "lotus-biscoff",
+            "slug": "lotus-biscoff",
+            "name": "Lotus Biscoff",
+            "price": 35000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/lotus-biscoff.webp",
+            "imageKind": "product"
+          }
+        ]
+      },
+      {
+        "id": "rancak-cilik",
+        "title": "Rancak Cilik (Paket Anak)",
+        "note": null,
+        "isPackage": true,
+        "items": [
+          {
+            "id": "rancak-cilik-telur-barendo",
+            "slug": "rancak-cilik-telur-barendo",
+            "name": "Rancak Cilik Telur Barendo",
+            "price": 43000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/telur-barendo.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "rancak-cilik-ayam-goreng",
+            "slug": "rancak-cilik-ayam-goreng",
+            "name": "Rancak Cilik Ayam Goreng",
+            "price": 49000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/ayam-goreng.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "rancak-cilik-ayam-pop",
+            "slug": "rancak-cilik-ayam-pop",
+            "name": "Rancak Cilik Ayam Pop",
+            "price": 49000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/ayam-pop.webp",
+            "imageKind": "product"
+          }
+        ]
+      },
+      {
+        "id": "add-on",
+        "title": "Add On",
+        "note": null,
+        "isPackage": false,
+        "items": [
+          {
+            "id": "nasi-putih",
+            "slug": "nasi-putih",
+            "name": "Nasi Putih",
+            "price": 14000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": null,
+            "imageKind": null
+          },
+          {
+            "id": "lontong",
+            "slug": "lontong",
+            "name": "Lontong",
+            "price": 6000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/lontong.webp",
+            "imageKind": "product"
+          }
+        ]
+      },
+      {
+        "id": "signature-drink",
+        "title": "Signature Drink",
+        "note": null,
+        "isPackage": false,
+        "items": [
+          {
+            "id": "es-durian",
+            "slug": "es-durian",
+            "name": "Es Durian",
+            "price": 42000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [
+              "chef"
+            ],
+            "description": null,
+            "image": "/images/menu/gadang/es-durian.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "es-kelapa-jeruk",
+            "slug": "es-kelapa-jeruk",
+            "name": "Es Kelapa Jeruk",
+            "price": 33000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [
+              "chef"
+            ],
+            "description": null,
+            "image": null,
+            "imageKind": null
+          },
+          {
+            "id": "es-kelapa-aren",
+            "slug": "es-kelapa-aren",
+            "name": "Es Kelapa Aren",
+            "price": 32000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [
+              "chef"
+            ],
+            "description": null,
+            "image": null,
+            "imageKind": null
+          },
+          {
+            "id": "es-kelapa-muda",
+            "slug": "es-kelapa-muda",
+            "name": "Es Kelapa Muda",
+            "price": 31000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [
+              "chef"
+            ],
+            "description": null,
+            "image": null,
+            "imageKind": null
+          },
+          {
+            "id": "es-tebak-minang",
+            "slug": "es-tebak-minang",
+            "name": "Es Tebak Minang",
+            "price": 40000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [
+              "chef"
+            ],
+            "description": null,
+            "image": "/images/menu/gadang/es-tebak-minang.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "es-selasih-lychee",
+            "slug": "es-selasih-lychee",
+            "name": "Es Selasih Lychee",
+            "price": 31000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [
+              "chef"
+            ],
+            "description": null,
+            "image": "/images/menu/gadang/es-selasih-lychee.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "es-timun-serut",
+            "slug": "es-timun-serut",
+            "name": "Es Timun Serut",
+            "price": 25000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [
+              "chef"
+            ],
+            "description": null,
+            "image": null,
+            "imageKind": null
+          },
+          {
+            "id": "es-jeruk-nipis",
+            "slug": "es-jeruk-nipis",
+            "name": "Es Jeruk Nipis",
+            "price": 21000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [
+              "chef"
+            ],
+            "description": null,
+            "image": null,
+            "imageKind": null
+          },
+          {
+            "id": "jeruk-nipis",
+            "slug": "jeruk-nipis",
+            "name": "Jeruk Nipis (Panas/Dingin)",
+            "price": 20000,
+            "prices": [
+              20000,
+              21000
+            ],
+            "priceLabel": "Rp20.000 / Rp21.000",
+            "badges": [
+              "chef"
+            ],
+            "description": null,
+            "image": null,
+            "imageKind": null
+          },
+          {
+            "id": "jeruk-peras",
+            "slug": "jeruk-peras",
+            "name": "Jeruk Peras (Panas/Dingin)",
+            "price": 25000,
+            "prices": [
+              25000,
+              26000
+            ],
+            "priceLabel": "Rp25.000 / Rp26.000",
+            "badges": [
+              "chef"
+            ],
+            "description": null,
+            "image": null,
+            "imageKind": null
+          },
+          {
+            "id": "es-teler",
+            "slug": "es-teler",
+            "name": "Es Teler",
+            "price": 38000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [
+              "chef"
+            ],
+            "description": null,
+            "image": "/images/menu/gadang/es-teler.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "es-nangka",
+            "slug": "es-nangka",
+            "name": "Es Nangka",
+            "price": 26000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [
+              "chef"
+            ],
+            "description": null,
+            "image": null,
+            "imageKind": null
+          },
+          {
+            "id": "es-lemon-madu",
+            "slug": "es-lemon-madu",
+            "name": "Es Lemon Madu",
+            "price": 26000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [
+              "chef"
+            ],
+            "description": null,
+            "image": null,
+            "imageKind": null
+          },
+          {
+            "id": "lemon-madu-hangat",
+            "slug": "lemon-madu-hangat",
+            "name": "Lemon Madu Hangat",
+            "price": 25000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [
+              "chef"
+            ],
+            "description": null,
+            "image": null,
+            "imageKind": null
+          },
+          {
+            "id": "blended-yoghurt-pisang-naga",
+            "slug": "blended-yoghurt-pisang-naga",
+            "name": "Blended Yoghurt Pisang Naga",
+            "price": 32000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [
+              "chef"
+            ],
+            "description": null,
+            "image": null,
+            "imageKind": null
+          },
+          {
+            "id": "es-campur",
+            "slug": "es-campur",
+            "name": "Es Campur",
+            "price": 35000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [
+              "chef"
+            ],
+            "description": null,
+            "image": "/images/menu/gadang/es-campur.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "kunyit-lemon-madu",
+            "slug": "kunyit-lemon-madu",
+            "name": "Kunyit Lemon Madu",
+            "price": 29000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [
+              "chef"
+            ],
+            "description": null,
+            "image": null,
+            "imageKind": null
+          }
+        ]
+      },
+      {
+        "id": "juice-series",
+        "title": "Juice Series",
+        "note": null,
+        "isPackage": false,
+        "items": [
+          {
+            "id": "jus-terong-belanda",
+            "slug": "jus-terong-belanda",
+            "name": "Jus Terong Belanda",
+            "price": 32000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/jus-terong-belanda.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "jus-belimbing",
+            "slug": "jus-belimbing",
+            "name": "Jus Belimbing",
+            "price": 30000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/jus-belimbing.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "jus-jambu",
+            "slug": "jus-jambu",
+            "name": "Jus Jambu",
+            "price": 30000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/jus-jambu.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "jus-mangga",
+            "slug": "jus-mangga",
+            "name": "Jus Mangga",
+            "price": 33000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/jus-mangga.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "jus-timun",
+            "slug": "jus-timun",
+            "name": "Jus Timun",
+            "price": 25000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/jus-timun.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "jus-tomat",
+            "slug": "jus-tomat",
+            "name": "Jus Tomat",
+            "price": 27000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/jus-tomat.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "jus-durian",
+            "slug": "jus-durian",
+            "name": "Jus Durian",
+            "price": 33000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/jus-durian.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "jus-melon",
+            "slug": "jus-melon",
+            "name": "Jus Melon",
+            "price": 30000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/jus-melon.webp",
+            "imageKind": "product"
+          }
+        ]
+      },
+      {
+        "id": "coffee-series",
+        "title": "Coffee Series",
+        "note": null,
+        "isPackage": false,
+        "items": [
+          {
+            "id": "es-kopi-susu-gula-aren",
+            "slug": "es-kopi-susu-gula-aren",
+            "name": "Es Kopi Susu Gula Aren",
+            "price": 29000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/es-kopi-susu-gula-aren.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "kopi-hitam",
+            "slug": "kopi-hitam",
+            "name": "Kopi Hitam (Panas/Dingin)",
+            "price": 26000,
+            "prices": [
+              26000,
+              27000
+            ],
+            "priceLabel": "Rp26.000 / Rp27.000",
+            "badges": [],
+            "description": null,
+            "image": null,
+            "imageKind": null
+          },
+          {
+            "id": "kopi-susu-panas",
+            "slug": "kopi-susu-panas",
+            "name": "Kopi Susu Panas",
+            "price": 28000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/kopi-susu-panas.webp",
+            "imageKind": "product"
+          }
+        ]
+      },
+      {
+        "id": "tea-series",
+        "title": "Tea Series",
+        "note": null,
+        "isPackage": false,
+        "items": [
+          {
+            "id": "es-teh-tarik",
+            "slug": "es-teh-tarik",
+            "name": "Es Teh Tarik",
+            "price": 24000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/teh-tarik.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "lemon-tea",
+            "slug": "lemon-tea",
+            "name": "Lemon Tea (Panas/Dingin)",
+            "price": 23000,
+            "prices": [
+              23000,
+              25000
+            ],
+            "priceLabel": "Rp23.000 / Rp25.000",
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/lemon-tea.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "teh-manis",
+            "slug": "teh-manis",
+            "name": "Teh Manis (Panas/Dingin)",
+            "price": 14000,
+            "prices": [
+              14000,
+              15000
+            ],
+            "priceLabel": "Rp14.000 / Rp15.000",
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/teh-manis.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "teh-tawar-free-refill",
+            "slug": "teh-tawar-free-refill",
+            "name": "Teh Tawar Free Refill (Panas/Dingin)",
+            "price": 13000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/teh-tawar.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "es-teh-leci",
+            "slug": "es-teh-leci",
+            "name": "Es Teh Leci",
+            "price": 29000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/es-teh-leci.webp",
+            "imageKind": "product"
+          },
+          {
+            "id": "teh-talua",
+            "slug": "teh-talua",
+            "name": "Teh Talua",
+            "price": 28000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/gadang/teh-talua.webp",
+            "imageKind": "product"
+          }
+        ]
+      },
+      {
+        "id": "mineral",
+        "title": "Mineral",
+        "note": null,
+        "isPackage": false,
+        "items": [
+          {
+            "id": "air-mineral",
+            "slug": "air-mineral",
+            "name": "Air Mineral",
+            "price": 14000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": null,
+            "imageKind": null
+          }
+        ]
+      }
+    ],
+    "stats": {
+      "items": 107,
+      "withPhoto": 91
+    }
+  },
+  {
+    "slug": "tianlala",
+    "brand": "tianlala",
+    "title": "Menu Tianlala",
+    "location": "Tian Lala",
+    "notes": [
+      "Topping tambahan Rp2.000: Boba, Coconut Jelly, Crystal Jelly, Pudding, Popping Boba, Waffle Cones, Oreo Crumbs.",
+      "Sugar level: Normal 100%, Less 70%, Half 50%. Ice level: Normal / Less."
+    ],
+    "sections": [
+      {
+        "id": "fresh-fruit-tea",
+        "title": "Fresh Fruit Tea",
+        "note": null,
+        "isPackage": false,
+        "items": [
+          {
+            "id": "ice-fresh-lemonade",
+            "slug": "ice-fresh-lemonade",
+            "name": "Ice Fresh Lemonade",
+            "price": 10000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/tianlala/fruit-tea.webp",
+            "imageKind": "category"
+          },
+          {
+            "id": "peach-oolong-tea",
+            "slug": "peach-oolong-tea",
+            "name": "Peach Oolong Tea",
+            "price": 10000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/tianlala/fruit-tea.webp",
+            "imageKind": "category"
+          },
+          {
+            "id": "jasmine-green-tea",
+            "slug": "jasmine-green-tea",
+            "name": "Jasmine Green Tea",
+            "price": 10000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/tianlala/fruit-tea.webp",
+            "imageKind": "category"
+          },
+          {
+            "id": "ice-lemon-tea",
+            "slug": "ice-lemon-tea",
+            "name": "Ice Lemon Tea",
+            "price": 12000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/tianlala/fruit-tea.webp",
+            "imageKind": "category"
+          },
+          {
+            "id": "peach-crystal-tea",
+            "slug": "peach-crystal-tea",
+            "name": "Peach Crystal Tea",
+            "price": 18000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/tianlala/fruit-tea.webp",
+            "imageKind": "category"
+          },
+          {
+            "id": "watermelon-explosion",
+            "slug": "watermelon-explosion",
+            "name": "Watermelon Explosion",
+            "price": 18000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/tianlala/fruit-tea.webp",
+            "imageKind": "category"
+          },
+          {
+            "id": "tropical-passion-fruit-tea",
+            "slug": "tropical-passion-fruit-tea",
+            "name": "Tropical Passion Fruit Tea",
+            "price": 16000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/tianlala/fruit-tea.webp",
+            "imageKind": "category"
+          },
+          {
+            "id": "mango-passion-fruit-tea",
+            "slug": "mango-passion-fruit-tea",
+            "name": "Mango Passion Fruit Tea",
+            "price": 16000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/tianlala/fruit-tea.webp",
+            "imageKind": "category"
+          },
+          {
+            "id": "milky-mango",
+            "slug": "milky-mango",
+            "name": "Milky Mango",
+            "price": 15000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/tianlala/fruit-tea.webp",
+            "imageKind": "category"
+          }
+        ]
+      },
+      {
+        "id": "premium-milk-tea",
+        "title": "Premium Milk Tea",
+        "note": null,
+        "isPackage": false,
+        "items": [
+          {
+            "id": "blooming-jasmine-milk-tea",
+            "slug": "blooming-jasmine-milk-tea",
+            "name": "Blooming Jasmine Milk Tea",
+            "price": 20000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [
+              "bestseller"
+            ],
+            "description": null,
+            "image": "/images/menu/tianlala/premium-milk-tea.webp",
+            "imageKind": "category"
+          },
+          {
+            "id": "peach-oolong-milk-tea",
+            "slug": "peach-oolong-milk-tea",
+            "name": "Peach Oolong Milk Tea",
+            "price": 20000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [
+              "bestseller"
+            ],
+            "description": null,
+            "image": "/images/menu/tianlala/premium-milk-tea.webp",
+            "imageKind": "category"
+          },
+          {
+            "id": "signature-earl-grey-milk-tea",
+            "slug": "signature-earl-grey-milk-tea",
+            "name": "Signature Earl Grey Milk Tea",
+            "price": 20000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [
+              "new"
+            ],
+            "description": null,
+            "image": "/images/menu/tianlala/premium-milk-tea.webp",
+            "imageKind": "category"
+          }
+        ]
+      },
+      {
+        "id": "milk-tea",
+        "title": "Milk Tea",
+        "note": null,
+        "isPackage": false,
+        "items": [
+          {
+            "id": "lemon-milk",
+            "slug": "lemon-milk",
+            "name": "Lemon Milk",
+            "price": 13000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/tianlala/milk-tea.webp",
+            "imageKind": "category"
+          },
+          {
+            "id": "full-topping-milk-tea",
+            "slug": "full-topping-milk-tea",
+            "name": "Full Topping Milk Tea",
+            "price": 22000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/tianlala/milk-tea.webp",
+            "imageKind": "category"
+          },
+          {
+            "id": "caramel-pudding-milk-tea",
+            "slug": "caramel-pudding-milk-tea",
+            "name": "Caramel Pudding Milk Tea",
+            "price": 19000,
+            "prices": [
+              19000,
+              22000
+            ],
+            "priceLabel": "Rp19.000 / Rp22.000",
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/tianlala/milk-tea.webp",
+            "imageKind": "category"
+          },
+          {
+            "id": "boba-milk-tea",
+            "slug": "boba-milk-tea",
+            "name": "Boba Milk Tea",
+            "price": 19000,
+            "prices": [
+              19000,
+              22000
+            ],
+            "priceLabel": "Rp19.000 / Rp22.000",
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/tianlala/milk-tea.webp",
+            "imageKind": "category"
+          },
+          {
+            "id": "brown-sugar-boba-milk-tea",
+            "slug": "brown-sugar-boba-milk-tea",
+            "name": "Brown Sugar Boba Milk Tea",
+            "price": 19000,
+            "prices": [
+              19000,
+              22000
+            ],
+            "priceLabel": "Rp19.000 / Rp22.000",
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/tianlala/milk-tea.webp",
+            "imageKind": "category"
+          },
+          {
+            "id": "coconut-jelly-milk-tea",
+            "slug": "coconut-jelly-milk-tea",
+            "name": "Coconut Jelly Milk Tea",
+            "price": 19000,
+            "prices": [
+              19000,
+              22000
+            ],
+            "priceLabel": "Rp19.000 / Rp22.000",
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/tianlala/milk-tea.webp",
+            "imageKind": "category"
+          },
+          {
+            "id": "chocolate-oreo-milk-tea",
+            "slug": "chocolate-oreo-milk-tea",
+            "name": "Chocolate Oreo Milk Tea",
+            "price": 19000,
+            "prices": [
+              19000,
+              22000
+            ],
+            "priceLabel": "Rp19.000 / Rp22.000",
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/tianlala/milk-tea.webp",
+            "imageKind": "category"
+          }
+        ]
+      },
+      {
+        "id": "shaker-dan-smoothies",
+        "title": "Shaker & Smoothies",
+        "note": null,
+        "isPackage": false,
+        "items": [
+          {
+            "id": "shake-a-grape-tea",
+            "slug": "shake-a-grape-tea",
+            "name": "Shake-a-Grape Tea",
+            "price": 22000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [
+              "bestseller"
+            ],
+            "description": null,
+            "image": "/images/menu/tianlala/shaker.webp",
+            "imageKind": "category"
+          },
+          {
+            "id": "shake-a-mango-tea",
+            "slug": "shake-a-mango-tea",
+            "name": "Shake-a-Mango Tea",
+            "price": 22000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [
+              "bestseller"
+            ],
+            "description": null,
+            "image": "/images/menu/tianlala/shaker.webp",
+            "imageKind": "category"
+          },
+          {
+            "id": "shake-a-strawberry-tea",
+            "slug": "shake-a-strawberry-tea",
+            "name": "Shake-a-Strawberry Tea",
+            "price": 22000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [
+              "bestseller"
+            ],
+            "description": null,
+            "image": "/images/menu/tianlala/shaker.webp",
+            "imageKind": "category"
+          },
+          {
+            "id": "grape-pudding-smoothies",
+            "slug": "grape-pudding-smoothies",
+            "name": "Grape Pudding Smoothies",
+            "price": 22000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/tianlala/shaker.webp",
+            "imageKind": "category"
+          },
+          {
+            "id": "mango-pudding-smoothies",
+            "slug": "mango-pudding-smoothies",
+            "name": "Mango Pudding Smoothies",
+            "price": 22000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/tianlala/shaker.webp",
+            "imageKind": "category"
+          },
+          {
+            "id": "strawberry-pudding-smoothies",
+            "slug": "strawberry-pudding-smoothies",
+            "name": "Strawberry Pudding Smoothies",
+            "price": 22000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/tianlala/shaker.webp",
+            "imageKind": "category"
+          }
+        ]
+      },
+      {
+        "id": "coffee",
+        "title": "Coffee",
+        "note": null,
+        "isPackage": false,
+        "items": [
+          {
+            "id": "iced-americano",
+            "slug": "iced-americano",
+            "name": "Iced Americano",
+            "price": 15000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/tianlala/coffee.webp",
+            "imageKind": "category"
+          },
+          {
+            "id": "iced-mocha-float",
+            "slug": "iced-mocha-float",
+            "name": "Iced Mocha Float",
+            "price": 18000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/tianlala/coffee.webp",
+            "imageKind": "category"
+          },
+          {
+            "id": "iced-latte",
+            "slug": "iced-latte",
+            "name": "Iced Latte",
+            "price": 20000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/tianlala/coffee.webp",
+            "imageKind": "category"
+          },
+          {
+            "id": "iced-coffee-float",
+            "slug": "iced-coffee-float",
+            "name": "Iced Coffee Float",
+            "price": 22000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/tianlala/coffee.webp",
+            "imageKind": "category"
+          }
+        ]
+      },
+      {
+        "id": "ice-cream-dan-sundaes",
+        "title": "Ice Cream & Sundaes",
+        "note": null,
+        "isPackage": false,
+        "items": [
+          {
+            "id": "tianlala-ice-cream",
+            "slug": "tianlala-ice-cream",
+            "name": "Tianlala Ice Cream",
+            "price": 8000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/tianlala/sundae.webp",
+            "imageKind": "category"
+          },
+          {
+            "id": "tianlala-yogurt-ice-cream",
+            "slug": "tianlala-yogurt-ice-cream",
+            "name": "Tianlala Yogurt Ice Cream",
+            "price": 8000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/tianlala/sundae.webp",
+            "imageKind": "category"
+          },
+          {
+            "id": "strawberry-sundae",
+            "slug": "strawberry-sundae",
+            "name": "Strawberry Sundae",
+            "price": 15000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/tianlala/sundae.webp",
+            "imageKind": "category"
+          },
+          {
+            "id": "mango-sundae",
+            "slug": "mango-sundae",
+            "name": "Mango Sundae",
+            "price": 16000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/tianlala/sundae.webp",
+            "imageKind": "category"
+          },
+          {
+            "id": "chocolate-oreo-sundae",
+            "slug": "chocolate-oreo-sundae",
+            "name": "Chocolate Oreo Sundae",
+            "price": 16000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/tianlala/sundae.webp",
+            "imageKind": "category"
+          },
+          {
+            "id": "brown-sugar-boba-sundae",
+            "slug": "brown-sugar-boba-sundae",
+            "name": "Brown Sugar Boba Sundae",
+            "price": 16000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [],
+            "description": null,
+            "image": "/images/menu/tianlala/sundae.webp",
+            "imageKind": "category"
+          }
+        ]
+      },
+      {
+        "id": "bucket-series",
+        "title": "Bucket Series (Paket Berbagi 1 Liter)",
+        "note": null,
+        "isPackage": true,
+        "items": [
+          {
+            "id": "fresh-fruit-tea-bucket",
+            "slug": "fresh-fruit-tea-bucket",
+            "name": "Fresh Fruit Tea Bucket",
+            "price": 26000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [
+              "bestseller"
+            ],
+            "description": "Ember teh buah segar 1 liter untuk dinikmati bersama.",
+            "image": "/images/menu/tianlala/bucket.webp",
+            "imageKind": "category"
+          },
+          {
+            "id": "happy-family-bucket",
+            "slug": "happy-family-bucket",
+            "name": "Happy Family Bucket",
+            "price": 26000,
+            "prices": null,
+            "priceLabel": null,
+            "badges": [
+              "bestseller"
+            ],
+            "description": "Ember milk tea kebahagiaan 1 liter untuk keluarga.",
+            "image": "/images/menu/tianlala/bucket.webp",
+            "imageKind": "category"
+          }
+        ]
+      }
+    ],
+    "stats": {
+      "items": 37,
+      "withPhoto": 0
+    }
+  }
+]

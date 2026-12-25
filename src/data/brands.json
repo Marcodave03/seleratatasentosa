@@ -1,0 +1,104 @@
+[
+  {
+    "slug": "tianlala",
+    "name": "Tian Lala",
+    "displayName": "Tianlala",
+    "category": "Kedai Minuman & Dessert",
+    "tagline": "Modern Tea, Ice Cream & Refreshments",
+    "summary": "Gerai minuman dan hidangan penutup (dessert / ice cream / tea) modern dengan kualitas bahan pilihan dan harga terjangkau. Menghadirkan kesegaran yang cocok dinikmati semua kalangan.",
+    "story": [
+      "Tian Lala menghadirkan teh buah segar, milk tea premium, kopi, serta es krim dan sundae dengan harga yang ramah untuk semua kalangan.",
+      "Menu andalannya adalah Premium Milk Tea (Blooming Jasmine, Peach Oolong, Signature Earl Grey), Fruit Splash Shaker, dan bucket 1 liter untuk dinikmati bersama."
+    ],
+    "cuisine": [
+      "Minuman",
+      "Teh",
+      "Kopi",
+      "Es Krim",
+      "Dessert"
+    ],
+    "priceRange": "Rp8.000 – Rp26.000",
+    "kbli": "Restoran & Kedai Minuman (KBLI 56101 & 56304)",
+    "heroImage": "/images/brands/tianlala-hero.webp",
+    "logo": "",
+    "accent": "#c8102e",
+    "outlets": [
+      {
+        "name": "Tian Lala Trans Studio Mall Cibubur",
+        "street": "Trans Studio Mall Cibubur, F3-05A, Jl. Alternatif Cibubur No. 230 A, Harjamukti",
+        "district": "Cimanggis",
+        "city": "Depok",
+        "region": "Jawa Barat",
+        "postalCode": "16454",
+        "hours": "Setiap Hari: 10.00 – 22.00 WIB",
+        "openingHours": "Mo-Su 10:00-22:00",
+        "services": [
+          "Dine-in",
+          "Takeaway"
+        ]
+      }
+    ],
+    "menus": [
+      "tianlala"
+    ],
+    "highlights": [
+      "Blooming Jasmine Milk Tea",
+      "Peach Oolong Milk Tea",
+      "Shaker Series",
+      "Fresh Fruit Tea Bucket",
+      "Happy Family Bucket"
+    ]
+  },
+  {
+    "slug": "gadang-barubah",
+    "name": "Gadang Barubah",
+    "displayName": "Gadang Barubah",
+    "category": "Restoran Masakan Padang",
+    "tagline": "Autentik Minangkabau • Modern Dining",
+    "summary": "Restoran masakan Padang autentik dengan cita rasa khas Minangkabau, bumbu rempah pilihan, dan penyajian modern yang nyaman untuk santap keluarga maupun acara perusahaan.",
+    "story": [
+      "Gadang Barubah hadir sebagai wujud dari sebuah perubahan besar dalam dunia kuliner Indonesia, mengemas tradisi yang kaya menjadi pengalaman bersantap yang modern dan futuristik. Terinspirasi dari keindahan budaya Minang yang penuh makna dan rasa.",
+      "Gadang Barubah membawa masakan Padang ke tingkat yang belum pernah ada sebelumnya, mempersembahkan hidangan autentik dalam sentuhan modern. Ini bukan hanya soal makan, tetapi soal menikmati warisan budaya dengan cara baru yang penuh inovasi.",
+      "Selamat menikmati perjalanan rasa Gadang Barubah, tradisi yang terus bergerak maju."
+    ],
+    "cuisine": [
+      "Masakan Padang",
+      "Minangkabau",
+      "Indonesia"
+    ],
+    "priceRange": "Rp6.000 – Rp395.000",
+    "kbli": "Restoran (KBLI 56101)",
+    "heroImage": "/images/brands/gadang-hero.webp",
+    "logo": "/images/brands/gadang-logo.webp",
+    "accent": "#f47b20",
+    "outlets": [
+      {
+        "name": "Gadang Barubah Puri Indah",
+        "street": "Jl. Puri Indah Raya Blok P1 Persil No. 1",
+        "district": "Kembangan Selatan, Kembangan",
+        "city": "Jakarta Barat",
+        "region": "DKI Jakarta",
+        "postalCode": "11610",
+        "hours": "Setiap Hari: 10.00 – 21.30 WIB",
+        "openingHours": "Mo-Su 10:00-21:30",
+        "services": [
+          "Dine-in",
+          "Takeaway",
+          "Nasi Box",
+          "Catering Acara"
+        ]
+      }
+    ],
+    "menus": [
+      "gadang-barubah"
+    ],
+    "highlights": [
+      "Rendang Daging",
+      "Gulai Ikan Kepala Kakap",
+      "Ayam Pop",
+      "Tunjang Hotplate",
+      "Dendeng Batokok",
+      "Telur Barendo"
+    ]
+  }
+]

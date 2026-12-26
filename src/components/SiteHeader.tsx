@@ -14,7 +14,7 @@ export default function SiteHeader({ lang }: { lang: Locale }) {
   const [open, setOpen] = useState(false);
   useEffect(() => setOpen(false), [raw]);
   useEffect(() => {
-    document.body.dataset.menuOpen = String(open);
+    document.documentElement.dataset.menuOpen = String(open);
   }, [open]);
 
   const isActive = (href: string) => {

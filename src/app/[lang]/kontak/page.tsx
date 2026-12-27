@@ -26,8 +26,10 @@ export default async function Contact({ params }: Props) {
         <div className="contact-info">
           <h2>{t.contactPage.address}</h2>
           <address>{c.address.full}</address>
+          <h2>{t.contactPage.operationalAddress}</h2>
+          <address>{c.operationalAddress.full}</address>
           <h2>{t.contactPage.phone}</h2>
-          <p><a href={`tel:+${c.whatsapp}`}>{c.phone}</a> · <a href={whatsappLink(t.wa.hello)} target="_blank" rel="noopener noreferrer">{t.cta.whatsapp}</a></p>
+          <p><a href={`tel:+${c.phoneIntl}`}>{c.phone}</a> · <a href={whatsappLink(t.wa.hello)} target="_blank" rel="noopener noreferrer">{t.cta.whatsapp}</a></p>
           <h2>{t.contactPage.email}</h2>
           <p><a href={`mailto:${c.email}`}>{c.email}</a></p>
         </div>

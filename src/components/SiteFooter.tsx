@@ -45,7 +45,11 @@ export default function SiteFooter({ lang }: { lang: Locale }) {
               <h3>{t.footer.headOffice}</h3>
               <address>
                 <p>{contact.address.full}</p>
-                <p><a href={`tel:+${contact.whatsapp}`}>{contact.phone}</a></p>
+              </address>
+              <h3>{t.footer.operationalOffice}</h3>
+              <address>
+                <p>{contact.operationalAddress.full}</p>
+                <p><a href={`tel:+${contact.phoneIntl}`}>{contact.phone}</a></p>
                 <p><a href={`mailto:${contact.email}`}>{contact.email}</a></p>
               </address>
             </div>

@@ -503,6 +503,7 @@ html[data-reveal] .split__media[data-reveal-item]:not(.is-revealed), html[data-r
 .site-footer ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; font-size: 1.0625rem; }
 .site-footer address { font-style: normal; display: grid; gap: 14px; font-size: 1.0625rem; font-weight: 300; line-height: 1.6; }
 .site-footer address p { margin: 0; }
+.site-footer address + h3 { margin-top: 32px; }
 .site-footer__top a:not(.button) { text-decoration: none; font-weight: 300; background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size .4s var(--ease-out); padding-bottom: 2px; }
 .site-footer__top a:not(.button):hover { background-size: 100% 1px; }
 .site-footer__top .site-footer__logo { background: none; }

@@ -84,16 +84,25 @@
   "contact": {
     "intro": "Untuk kebutuhan reservasi rombongan, pesanan catering perusahaan, peluang kemitraan, maupun pertanyaan umum, silakan hubungi kantor pusat kami.",
     "address": {
-      "street": "Ruko Golf Island Blok E Nomor 109-111, Kapuk Muara",
-      "district": "Penjaringan",
-      "city": "Jakarta Utara",
-      "region": "DKI Jakarta",
-      "postalCode": "14470",
+      "street": "Hampton Boulevard K/17, Sektor Hampton Promenade, Serpong",
+      "district": "Medang, Pagedangan",
+      "city": "Kabupaten Tangerang",
+      "region": "Banten",
+      "postalCode": "15334",
       "country": "ID",
-      "full": "Ruko Golf Island Blok E Nomor 109-111, Kapuk Muara, Penjaringan, Jakarta Utara, DKI Jakarta 14470"
+      "full": "Hampton Boulevard K/17, Sektor Hampton Promenade, Serpong, Medang, Pagedangan, Kabupaten Tangerang, Banten 15334"
     },
-    "phone": "0813-1932-6572",
-    "whatsapp": "6281319326572",
+    "operationalAddress": {
+      "street": "Jl. Bintaro Utama I Blok ED 1 No. 14A, Sektor 5, Bintaro Jaya",
+      "district": "Jurangmangu Timur, Pondok Aren",
+      "city": "Kota Tangerang Selatan",
+      "region": "Banten",
+      "postalCode": "15222",
+      "country": "ID",
+      "full": "Jl. Bintaro Utama I Blok ED 1 No. 14A, Sektor 5, Bintaro Jaya, Jurangmangu Timur, Pondok Aren, Tangerang Selatan, Banten 15222"
+    },
+    "phone": "0811-1077-7737",
+    "whatsapp": "6281110777737",
     "email": "seleratata.sentosa@gmail.com",
     "topics": [
       "Pertanyaan Umum Korporat",
@@ -101,6 +110,7 @@
       "Gadang Barubah (Puri Indah)",
       "Catering & Acara Perusahaan",
       "Peluang Kemitraan"
-    ]
+    ],
+    "phoneIntl": "6281110777737"
   }
 }

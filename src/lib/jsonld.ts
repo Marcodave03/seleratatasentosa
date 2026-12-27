@@ -20,7 +20,7 @@ export function organizationLd(lang: Locale = 'id') {
     foundingLocation: 'Jakarta Utara, Indonesia',
     identifier: [{ '@type': 'PropertyValue', propertyID: 'NIB', value: company.legal.nib }],
     email: company.contact.email,
-    telephone: '+' + company.contact.whatsapp,
+    telephone: '+' + company.contact.phoneIntl,
     address: {
       '@type': 'PostalAddress', streetAddress: addr.street, addressLocality: `${addr.district}, ${addr.city}`,
       addressRegion: addr.region, postalCode: addr.postalCode, addressCountry: addr.country,
